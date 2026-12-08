@@ -1,0 +1,8 @@
+---
+deployment:
+  tasks:
+    # Change to $HOME/public_html/vidaplus/ if deploying into a subfolder
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -f index.html services.html medicines.html about.html refill.html reviews.html visit.html styles.css script.js .htaccess $DEPLOYPATH
+    - /bin/cp -Rf assets $DEPLOYPATH
